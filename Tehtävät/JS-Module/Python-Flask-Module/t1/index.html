@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doppio+One&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Rubik+Storm&display=swap" rel="stylesheet">
+    <style>
+        .jetbrains-mono-<uniquifier> {
+                             font-family: "JetBrains Mono", monospace;
+                             font-optical-sizing: auto;
+                             font-weight: <weight>;
+                             font-style: normal;
+                         }
+
+        html * {
+            font-family: "JetBrains Mono", monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tervetuloa nettisivuun! Tarkistan, onko luku alkuluku vai ei</h1>
+    <form>
+        <label for="number_input">Kirjoita luku:</label><br>
+        <input type="number" id="number_input" name="number_inut"><br><br>
+
+        <input type="submit" value="Submit" id="submit_button">
+    </form>
+    <p id="output"></p>
+</body>
+</html>

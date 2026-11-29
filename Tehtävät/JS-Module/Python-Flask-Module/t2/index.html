@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doppio+One&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Rubik+Storm&display=swap" rel="stylesheet">
+    <style>
+        .jetbrains-mono-<uniquifier> {
+                             font-family: "JetBrains Mono", monospace;
+                             font-optical-sizing: auto;
+                             font-weight: <weight>;
+                             font-style: normal;
+                         }
+
+        html * {
+            font-family: "JetBrains Mono", monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tervetuloa nettisivuun!</h1>
+    <form>
+        <label for="word_input">Kirjoita sana:</label><br>
+        <input type="text" id="word_input" name="word_input"><br><br>
+
+        <input type="submit" value="Submit" id="submit_button">
+    </form><br>
+    <form><br>
+        <p>Paina nappia, jotta saat listan kaikista käännöksistä</p><br>
+        <input type="submit" value="Submit" id="get_all_words_button">
+    </form>
+    <form><br>
+        <p>Kirjoita sana englanniksi ja suomeksi, jonka haluat lisätä</p>
+        <label for="new_word_input_fi">Sana suomeksi</label><br>
+        <input type="text" id="new_word_input_fi" name="new_word_input_fi"><br><br>
+
+        <label for="new_word_input_en">Sana suomeksi</label><br>
+        <input type="text" id="new_word_input_en" name="new_word_input_en"><br><br>
+
+        <input type="submit" value="Submit" id="new_word_button">
+    </form>
+    <p id="output"></p>
+</body>
+</html>
