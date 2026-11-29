@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="main.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doppio+One&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Rubik+Storm&display=swap" rel="stylesheet">
+    <style>
+        .jetbrains-mono-<uniquifier> {
+                             font-family: "JetBrains Mono", monospace;
+                             font-optical-sizing: auto;
+                             font-weight: <weight>;
+                             font-style: normal;
+                         }
+
+        html * {
+            font-family: "JetBrains Mono", monospace;
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div id="calculator">
+        <input type="text" id="first_number" placeholder="Kirjoita luku"/>
+        <input type="text" id="second_number" placeholder="Kirjoita luku"/>
+
+        <div id="calculation_method">
+            <button id="sum_button">Summa (+)</button>
+            <button id="difference_button">Erotus (-)</button>
+            <button id="multiplication_button">Kertolasku (*)</button>
+            <button id="division_button">Jakolasku (÷)</button>
+        </div>
+        <p id="result"></p>
+    </div>
+</body>
+</html>
